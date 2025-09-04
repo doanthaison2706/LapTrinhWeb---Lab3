@@ -1,0 +1,31 @@
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/bin/Debug/net6.0/appsettings.Development.json
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/bin/Debug/net6.0/appsettings.json
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/bin/Debug/net6.0/LapTrinhWeb (Labguide03).staticwebassets.runtime.json
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/bin/Debug/net6.0/LapTrinhWeb (Labguide03)
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/bin/Debug/net6.0/LapTrinhWeb (Labguide03).deps.json
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/bin/Debug/net6.0/LapTrinhWeb (Labguide03).runtimeconfig.json
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/bin/Debug/net6.0/LapTrinhWeb (Labguide03).dll
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/bin/Debug/net6.0/LapTrinhWeb (Labguide03).pdb
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/LapTrinhWeb (Labguide03).csproj.AssemblyReference.cache
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/LapTrinhWeb (Labguide03).GeneratedMSBuildEditorConfig.editorconfig
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/LapTrinhWeb (Labguide03).AssemblyInfoInputs.cache
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/LapTrinhWeb (Labguide03).AssemblyInfo.cs
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/LapTrinhWeb (Labguide03).csproj.CoreCompileInputs.cache
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/LapTrinhWeb (Labguide03).MvcApplicationPartsAssemblyInfo.cache
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/LapTrinhWeb (Labguide03).RazorAssemblyInfo.cache
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/LapTrinhWeb (Labguide03).RazorAssemblyInfo.cs
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/staticwebassets/msbuild.LapTrinhWeb (Labguide03).Microsoft.AspNetCore.StaticWebAssets.props
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/staticwebassets/msbuild.build.LapTrinhWeb (Labguide03).props
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/staticwebassets/msbuild.buildMultiTargeting.LapTrinhWeb (Labguide03).props
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/staticwebassets/msbuild.buildTransitive.LapTrinhWeb (Labguide03).props
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/staticwebassets.pack.json
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/staticwebassets.build.json
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/staticwebassets.development.json
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/scopedcss/bundle/LapTrinhWeb (Labguide03).styles.css
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/scopedcss/projectbundle/LapTrinhWeb (Labguide03).bundle.scp.css
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/LapTrinhWeb (Labguide03).dll
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/refint/LapTrinhWeb (Labguide03).dll
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/LapTrinhWeb (Labguide03).pdb
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/LapTrinhWeb (Labguide03).genruntimeconfig.cache
+/Users/doanthaison/Projects/LapTrinhWeb (Labguide03)/LapTrinhWeb (Labguide03)/obj/Debug/net6.0/ref/LapTrinhWeb (Labguide03).dll

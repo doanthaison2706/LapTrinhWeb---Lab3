@@ -1,0 +1,83 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<style>
+    .category {
+        background: #fdfdfd;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        overflow: hidden;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        margin-bottom: 20px;
+    }
+
+        .category h3 {
+            margin: 0;
+            background: linear-gradient(90deg, #007bff, #0056b3);
+            color: #fff;
+            padding: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .category ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .category li {
+            display: flex;
+            align-items: center;
+            padding: 10px 12px;
+            border-bottom: 1px solid #eee;
+            font-size: 14px;
+            color: #333;
+            transition: all 0.25s ease;
+        }
+
+            .category li:last-child {
+                border-bottom: none;
+            }
+
+            .category li::before {
+                margin-right: 8px;
+                font-size: 14px;
+                color: #007bff;
+            }
+
+            .category li:hover {
+                background: #f0f8ff;
+                color: #007bff;
+                padding-left: 18px; /* trượt nhẹ sang phải */
+                cursor: pointer;
+            }
+    .sidebar-banner img {
+        width: 100%;
+        border-radius: 6px;
+        margin-top: 15px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+</style>
+<div class="category">
+    <h3>Danh mục sản phẩm</h3>
+    <ul>
+        <li>Áo dài</li>
+        <li>Áo đồng phục</li>
+        <li>Túi xách</li>
+        <li>Hộp đựng</li>
+        <li>Ví da</li>
+        <li>Thắt lưng da</li>
+        <li>Tủ lạnh</li>
+        <li>Quạt điện</li>
+        <li>Lò sưởi</li>
+    </ul>
+</div>
+ @*Banner quảng cáo*@
+<div class="sidebar-banner">
+    <img src="~/images/banner.jpg" alt="Khuyến mãi" />
+</div>
